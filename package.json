@@ -1,0 +1,14 @@
+{
+  "name": "code3",
+  "version": "0.1.0",
+  "description": "Public-safety scanner monitor: stream -> VAD -> whisper.cpp -> llama-server -> Home Assistant",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.js",
+    "start:node22": "node --experimental-sqlite --env-file-if-exists=.env src/main.js"
+  }
+}

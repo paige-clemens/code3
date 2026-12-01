@@ -1,0 +1,11 @@
+services:
+  code3:
+    build: .
+    container_name: code3
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TZ: America/Chicago
+      DATA_DIR: /data
+    volumes:
+      - ./data:/data
